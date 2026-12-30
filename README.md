@@ -1,5 +1,9 @@
 # 2D Game Art Direction Brief Skill for Grok
 
+![Animated demo](demo.gif)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 A 2D game art direction brief skill for Grok that directs original 2D game art: characters, tile maps, UI, and a cohesive palette.
 
 This 2D game art direction brief is for creators and builders who use Grok and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable 2D game art direction brief workflow instead of improvising each time.
